@@ -1,0 +1,209 @@
+✅ CORE FLOW
+
+introduction.html
+
+Long before stone sealed behind you, the dungeon existed as a proving ground.
+Not for heroes—but for those who believed they understood truth.
+Its halls were built to remember. Every misstep, every shortcut, every lie told to oneself echoes here.
+There is no map.
+There is no mercy.
+Death is not an ending—only instruction.
+
+
+the_threshold.html
+
+Cold stone presses against your back as you awaken at the mouth of the dungeon.
+The way behind you seals shut with a sound that feels final.
+Ahead, darkness divides into paths that promise nothing.
+This place remembers failure.
+It waits to see what you will choose.
+
+
+✅ EARLY PATHS
+
+hall_of_rusted_blades.html
+
+Blade mechanisms line the corridor, frozen mid‑strike.
+Scratches carved into the stone tell the same story again and again—panic, speed, and failure.
+Some traps still tremble, eager to finish what time interrupted.
+
+
+stair_of_whispers.html
+
+A spiraling stair descends into shadow.
+Whispers cling to the stone, repeating fragments of fear, regret, and unfinished prayers.
+Some of the voices sound disturbingly familiar.
+
+
+chamber_of_chains.html
+
+Heavy chains sway without wind.
+Open manacles hang at uneven heights, as though their occupants were taken in haste.
+Long drag marks trail across the floor—slow, deliberate, final.
+
+
+✅ MISDIRECTION & OBSERVATION
+
+watchers_ledge.html
+
+A narrow ledge skirts a deep drop.
+Stone statues line the wall, each carved mid‑scream.
+One statue looks newer than the rest.
+
+
+broken_armory.html
+
+Rust‑eaten weapons litter the floor.
+Every blade here has failed someone before.
+You feel the dungeon watching your hands.
+
+
+corridor_of_echoed_steps.html
+
+Your footsteps echo—then repeat themselves behind you.
+When you stop, the second set continues.
+
+
+✅ KEY ROOMS
+
+flooded_reliquary.html
+
+Thick water presses against the ruined walls, swallowing sound and sense alike.
+Broken statues stare from beneath the surface.
+Something moves where it shouldn’t.
+
+
+shrine_of_the_unseen_judge.html
+
+A faceless idol towers above a basin of black liquid.
+The air grows heavy.
+You feel measured—not for strength, but intent.
+
+
+gallery_of_false_paths.html
+
+Remnants of shattered escapes line the walls, each promising freedom that never came.
+One frame alone remains intact, dustless and waiting.
+
+
+✅ DANGER & FALSE HOPE
+
+the_broken_exit.html
+
+A shaft of sunlight pours from above—warmth, air, freedom.
+Claw marks line the stone.
+Many climbed. None finished.
+
+
+the_returning_door.html
+
+A pristine stone door stands upright, untouched by time.
+It feels familiar—welcoming.
+Above it, carved deep into stone:
+“ALL FAILURES WALK THIS WAY AGAIN.”
+
+
+pit_of_spines.html
+
+The floor gives way without warning.
+Below waits sharpened stone and bone.
+There is no gentle landing here—only consequence.
+
+
+the_devouring_silence.html
+
+Sound dies here—breath, heartbeat, even thought.
+The silence is not empty.
+It is hungry.
+
+
+✅ DISTORTION & MEMORY
+
+chamber_of_rotating_walls.html
+
+The room grinds and shifts around you.
+Walls slide. Exits appear, then vanish.
+One opening lingers just long enough to tempt you.
+
+
+blood_written_warning.html
+
+A frantic message is smeared across the wall in dried blood:
+“DO NOT TRUST THE CENTER.”
+The center hums softly, inviting you to prove it wrong.
+
+
+trial_of_repetition.html
+
+You recognize this room.
+You have died here before.
+The dungeon waits to see if you will repeat the same choice.
+
+
+vault_of_fractured_time.html
+
+Memories flood your mind—deaths, near‑escapes, half‑learned lessons.
+Too much remembrance can drown as surely as water.
+
+
+✅ TRUTH PATH
+
+the_dual_sentinels.html
+
+Two stone guardians stand unmoving, carved into opposing walls.
+Their judgment is silent, patient.
+They will not move until chosen.
+
+
+the_sealed_way_forward.html
+
+Runes pulse across a sealed archway.
+The magic resisting you feels tired—uncertain whether to deny you or acknowledge you.
+
+
+the_mercy_that_isnt.html
+
+A clear fountain bubbles gently.
+Relief almost blooms—until your reflection shows you dying.
+
+
+the_narrow_truth.html
+
+The passage narrows until hesitation itself becomes impossible.
+There is no room here for doubt.
+
+
+the_chamber_of_resolve.html
+
+Time feels absent here.
+Only choice remains.
+Comfort urges you to stop—yet forward still calls.
+
+
+✅ ENDINGS
+
+the_false_ending.html
+
+Warm light and open sky greet you.
+For a single breath, you believe—
+Then the ground vanishes beneath your step.
+
+
+escape_that_fails.html
+
+A ladder climbs toward an opening that smells of rain and freedom.
+Halfway up, the stone crumbles.
+
+
+the_final_gate.html
+
+Hushed mechanisms align beyond sight as ancient symbols lock into place.
+The gate listens more than it resists.
+
+
+the_dungeon_breaks.html
+
+You step beyond the final gate.
+The dungeon shudders, then collapses inward, sealing itself forever.
+For the first time, there is no awakening on cold stone.
+You are free.

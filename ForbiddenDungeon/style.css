@@ -1,0 +1,244 @@
+body{background:#0e0e0e;color:#e6e6e6;font-family:Georgia,serif;margin:0}
+.scene{max-width:820px;margin:52px auto;padding:30px;background:#141414;border:1px solid #333}
+h1{text-align:center;margin:0 0 16px}
+.story{line-height:1.7;font-size:18px}
+.scene-image{width:100%;max-height:360px;object-fit:cover;border:1px solid #333;margin-bottom:18px}
+.choices{margin-top:26px;padding-top:16px;border-top:1px solid #2a2a2a}
+.choices a{display:block;margin:12px 0;color:#c9a44c;text-decoration:none}
+.choices a:hover{text-decoration:underline}
+.small{opacity:.6;font-size:14px;text-align:center;margin-top:20px}
+.notice{text-align:center;margin-top:12px}
+.hidden{display:none}
+.fade-in{opacity:0;transform:translateY(6px);transition:.5s}
+.fade-in.show{opacity:1;transform:none}
+.inputRow{display:flex;gap:10px;justify-content:center;margin-top:14px}
+input,button{padding:10px;background:#0f0f0f;color:#fff;border:1px solid #333;border-radius:6px}
+
+/* Death image overlay */
+.death-wrapper {
+  position: relative;
+}
+
+.death-wrapper img {
+  width: 100%;
+  max-height: 360px;
+  object-fit: cover;
+  filter: brightness(0.65) contrast(1.1);
+}
+
+.death-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  pointer-events: none;
+}
+
+.death-title {
+  font-size: 48px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin: 0;
+  color: #f2f2f2;
+  text-shadow: 0 4px 12px rgba(0,0,0,0.9);
+}
+
+.death-subtitle {
+  margin-top: 10px;
+  font-size: 14px;
+  opacity: 0.85;
+  color: #ddd;
+  max-width: 80%;
+  text-align: center;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.8);
+}
+
+/* =========================
+   Death Atmosphere Effects
+   ========================= */
+
+.death-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+/* SUBTLE FOG DRIFT */
+.death-wrapper::after {
+  content: "";
+  position: absolute;
+  inset: -20%;
+  background:
+    radial-gradient(ellipse at 50% 60%, rgba(255,255,255,0.06), transparent 55%),
+    radial-gradient(ellipse at 30% 40%, rgba(255,255,255,0.04), transparent 55%);
+  animation: fogDrift 18s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes fogDrift {
+  0%   { transform: translateX(0); }
+  50%  { transform: translateX(-6%); }
+  100% { transform: translateX(0); }
+}
+
+/* LIGHT FLICKER ON IMAGE */
+.death-wrapper img {
+  animation: lightFlicker 6s infinite;
+}
+
+@keyframes lightFlicker {
+  0%   { filter: brightness(0.65); }
+  45%  { filter: brightness(0.68); }
+  50%  { filter: brightness(0.62); }
+  55%  { filter: brightness(0.67); }
+  100% { filter: brightness(0.65); }
+}
+
+/* DUST PULSE (VERY SUBTLE) */
+.death-overlay {
+  animation: dustPulse 10s ease-in-out infinite;
+}
+
+@keyframes dustPulse {
+  0%   { opacity: 1; }
+  50%  { opacity: 0.95; }
+  100% { opacity: 1; }
+}
+``
+/* =========================
+   Landing Page Styles
+   ========================= */
+
+.landing-body {
+  margin: 0;
+  height: 100vh;
+  background:
+    radial-gradient(circle at center, rgba(0,0,0,0.45), rgba(0,0,0,0.9)),
+    url("images/landing_bg.jpg") center/cover no-repeat fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Georgia, serif;
+}
+
+.landing-container {
+  text-align: center;
+  color: #e6e6e6;
+  max-width: 640px;
+  padding: 40px;
+}
+
+.landing-logo {
+  max-width: 160px;
+  margin-bottom: 24px;
+  opacity: 0.9;
+}
+
+.landing-title {
+  font-size: 42px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  text-shadow: 0 6px 18px rgba(0,0,0,0.9);
+}
+
+.landing-subtitle {
+  font-size: 18px;
+  line-height: 1.6;
+  opacity: 0.85;
+  margin-bottom: 28px;
+}
+
+.landing-form-link {
+  display: block;
+  margin-bottom: 18px;
+  color: #aaa;
+  text-decoration: underline;
+  font-size: 14px;
+}
+
+.enter-button {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 14px 38px;
+  border: 1px solid #c9a44c;
+  color: #c9a44c;
+  text-decoration: none;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+
+.enter-button:hover {
+  background: #c9a44c;
+  color: #141414;
+}
+
+/* =========================
+   Subtle Stone Glow (Logo)
+   ========================= */
+
+.stone-glow {
+  position: relative;
+  animation: stoneGlow 6s ease-in-out infinite;
+  filter: drop-shadow(0 0 6px rgba(201,164,76,0.25));
+}
+
+/* Breathing rune-like glow */
+@keyframes stoneGlow {
+  0% {
+    filter:
+      drop-shadow(0 0 4px rgba(201,164,76,0.15))
+      brightness(0.95);
+  }
+  50% {
+    filter:
+      drop-shadow(0 0 12px rgba(201,164,76,0.45))
+      brightness(1.05);
+  }
+  100% {
+    filter:
+      drop-shadow(0 0 4px rgba(201,164,76,0.15))
+      brightness(0.95);
+  }
+}
+
+/* Optional inner aura */
+.stone-glow::after {
+  content: "";
+  position: absolute;
+  inset: -8px;
+  border-radius: 50%;
+  background: radial-gradient(circle,
+    rgba(201,164,76,0.25),
+    transparent 65%);
+  opacity: 0.3;
+  animation: innerBreath 6s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes innerBreath {
+  0%, 100% { opacity: 0.25; }
+  50%      { opacity: 0.45; }
+}
+
+.landing-body {
+  margin: 0;
+  min-height: 100vh;
+
+  background-image:
+    radial-gradient(circle at center, rgba(0,0,0,0.45), rgba(0,0,0,0.9)),
+    url("images/landing_bg.jpg");
+
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  /* ❌ DO NOT use fixed in SharePoint */
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Georgia, serif;
+}
+

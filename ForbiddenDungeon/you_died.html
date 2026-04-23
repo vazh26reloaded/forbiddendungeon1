@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>You Died</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="scene">
+
+  <div class="death-wrapper">
+    <img
+      class="scene-image you-died-image"
+      src="images/you_died.jpg"
+      alt="Death remembers you">
+
+    <div class="death-overlay">
+      
+      <div class="death-subtitle" id="deathSubtitle">
+        The dungeon records this failure.
+      </div>
+    </div>
+  </div>
+
+  <div class="choices" style="margin-top:24px;">
+    <center><a href="the_threshold.html">Awaken once more at the threshold</a></center>
+  </div>
+
+  <div class="small">The Dungeon That Remembers</div>
+  <div class="small">Created with Copilot by Vazh</div>
+
+</div>
+
+<script>
+  // Read cause directly from URL (?cause=...)
+  const params = new URLSearchParams(window.location.search);
+  const cause = params.get("cause");
+
+  if (cause) {
+    document.getElementById("deathSubtitle").textContent = cause;
+  }
+</script>
+
+</body>
+</html>

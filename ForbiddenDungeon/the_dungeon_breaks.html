@@ -1,0 +1,89 @@
+﻿<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>The Dungeon Breaks</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="scene">
+  <img class="scene-image" src="images/the_dungeon_breaks.jpg" alt="The Dungeon Breaks">
+
+  <h1>The Dungeon Breaks</h1>
+  <p class="story">
+    You step beyond the final gate.
+    The dungeon shudders, then collapses inward, sealing itself forever.
+    For the first time, there is no awakening on cold stone.
+    You are free.
+  </p>
+
+  <hr>
+
+  <p class="story" style="text-align:center"><em>Say what ends all lies.</em></p>
+
+  <div class="inputRow">
+    <input id="pw" type="password" placeholder="Enter password">
+    <button id="btn">Reveal</button>
+  </div>
+
+  <p id="msg" class="notice"></p>
+  <p id="hint" class="notice hidden"></p>
+
+  <p id="restartText" class="story hidden" style="text-align:center;opacity:.85">
+    The dungeon does not mind repetition.<br>
+    It teaches those willing to walk again.
+  </p>
+
+  <div id="restart" class="choices hidden fade-in">
+    <a href="the_threshold.html">Walk the path again</a>
+  </div>
+
+  
+<div id="formArea" class="choices hidden">
+
+ <center> <p class="story" style="text-align:center; opacity:0.85;">
+    Few reach this point. Fewer are remembered.
+  </p>
+
+  <a href="https://forms.office.com/e/YRjuqEE3mM" target="_blank">
+    Set your name in stone and join the survivors
+ </center> </a>
+
+</div>
+
+
+<script>
+(function(){
+  const correct="TRUTH";
+  let attempts=0;
+  const pw=document.getElementById("pw");
+  const msg=document.getElementById("msg");
+  const hint=document.getElementById("hint");
+  const restart=document.getElementById("restart");
+  const restartText=document.getElementById("restartText");
+  const formArea=document.getElementById("formArea");
+
+  document.getElementById("btn").onclick=()=>{
+    if(pw.value.toUpperCase()===correct){
+      msg.textContent="Accepted.";
+      formArea.classList.remove("hidden");
+      return;
+    }
+    attempts++;
+    msg.textContent="Incorrect.";
+    if(attempts>=5){
+      hint.textContent="The correct path mattered.";
+      hint.classList.remove("hidden");
+      restart.classList.remove("hidden");
+      restartText.classList.remove("hidden");
+      setTimeout(()=>restart.classList.add("show"),600);
+    }
+  };
+})();
+</script>
+
+  <div class="small">The Dungeon That Remembers</div>
+  <div class="small">Created with Copilot by Vazh</div>
+</div>
+</body>
+</html>
